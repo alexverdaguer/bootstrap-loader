@@ -5,9 +5,9 @@
   "main": "loader.js",
   "scripts": {
     "test": "node_package/scripts/test",
-    "start": "npm run lint && npm run clean && npm run dev",
-    "dev": "babel --watch --out-dir lib src",
-    "build": "babel --out-dir lib src",
+    "start": "node init && npm run lint && npm run clean && npm run dev",
+    "dev": "node init && babel --watch --out-dir lib src",
+    "build": "node init && babel --out-dir lib src",
     "lint": "eslint --ext .js .",
     "clean": "rm -rf lib",
     "prerelease": "npm run lint && npm run clean && npm run build",
